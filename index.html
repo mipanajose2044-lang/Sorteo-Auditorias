@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sorteo de Auditorías</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sorteo de Auditorías</h1>
+
+<div id="pantallaCarga" class="pantalla activa">
+    <input type="file" id="fileInput" accept=".xlsx" />
+    <br><br>
+    <button onclick="procesarExcel()">Cargar datos</button>
+</div>
+
+<div id="pantallaInicio" class="pantalla">
+    <button onclick="iniciarSorteo()" class="btn-grande">Iniciar</button>
+</div>
+
+<div id="pantallaRuleta" class="pantalla">
+
+    <button id="btnSiguiente" onclick="siguientePaso()" class="btn-grande">
+        Girar ruleta
+    </button>
+
+    <h2 id="contador">Asignación: 0 de 0</h2>
+
+    <h2>Ruleta</h2>
+
+    <div class="contenedor-ruletas">
+        <div class="ruleta-container">
+            <div class="flecha">→</div>
+            <div id="ruletaAuditora" class="ruleta-circular"></div>
+            <div class="circulo-centro"></div>
+        </div>
+
+        <div class="ruleta-container">
+            <div class="flecha">→</div>
+            <div id="ruletaAuditada" class="ruleta-circular"></div>
+            <div class="circulo-centro"></div>
+        </div>
+    </div>
+
+    <h3 id="resultadoActual"></h3>
+
+    <h2>Resultados</h2>
+
+    <table border="1" id="tablaResultados">
+        <thead>
+            <tr>
+                <th>No. Auditora</th>
+                <th>Auditora</th>
+                <th>Auditada</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+</div>
+
+<div id="pantallaResumen" class="pantalla">
+
+    <h2>Resumen del sorteo</h2>
+
+    <h3>Orden de aparición en la ruleta</h3>
+    <table border="1" id="tablaResumen">
+        <thead>
+            <tr>
+                <th>No. Auditora</th>
+                <th>Auditora</th>
+                <th>Auditada</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h3>Orden del archivo subido</h3>
+    <table border="1" id="tablaOrdenada">
+        <thead>
+            <tr>
+                <th>No. Auditora</th>
+                <th>Auditora</th>
+                <th>Auditada</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <br><br>
+    <button onclick="descargarExcel()" class="btn-grande">
+    Descargar resultados
+    </button>
+
+</div>
+<pre id="output"></pre>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+
+</body>

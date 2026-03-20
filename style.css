@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+.contenedor-ruletas {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 30px;
+}
+
+.ruleta-container {
+    position: relative;
+}
+
+.ruleta-circular {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border: 4px solid #333;
+    border-radius: 50%;
+    margin: auto;
+}
+.flecha {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(40%, -50%);
+    font-size: 70px;
+    z-index: 20;
+    color: white; 
+}
+.elemento {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: 0 0;
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+    text-align: center;
+}
+.ruleta-circular {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    border: 4px solid #333;
+    border-radius: 50%;
+    overflow: hidden; 
+}
+.circulo-centro {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgb(32, 32, 32);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10; 
+}
+.pantalla {
+    display: none;
+    margin-top: 40px;
+}
+
+.pantalla.activa {
+    display: block;
+}
+
+.btn-grande {
+    font-size: 24px;
+    padding: 15px 40px;
+    cursor: pointer;
+}
+#tablaResultados {
+    margin: 30px auto; 
+    border-collapse: collapse;
+    background: rgb(255, 234, 175);
+}
+
+#tablaResultados th {
+    background-color: #1a5322; 
+    color: white; 
+}
+#tablaResultados td {
+    padding: 10px 20px;
+    text-align: center;
+}
+#tablaResumen, #tablaOrdenada {
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: rgb(255, 234, 175);
+}
+
+#tablaResumen th, #tablaOrdenada th {
+    background-color: #1a5322;
+    color: white;
+}
+
+#tablaResumen td, #tablaOrdenada td {
+    padding: 10px 20px;
+    text-align: center;
+}
